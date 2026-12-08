@@ -1,5 +1,3 @@
-/* Write your PL/SQL query statement below */
-SELECT email AS Email
-FROM Person
-GROUP BY email
-HAVING COUNT(email) > 1;
+select email as Email from  Person 
+group by email
+having count(email) >1;
