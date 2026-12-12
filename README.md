@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/pavan1173/leetcode/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/pavan1173/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/pavan1173/leetcode/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/pavan1173/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pavan1173/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pavan1173/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/pavan1173/leetcode/tree/master/0204-count-primes) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/pavan1173/leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/pavan1173/leetcode/tree/master/0072-edit-distance) |
 | [0095-unique-binary-search-trees-ii](https://github.com/pavan1173/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
+| [0152-maximum-product-subarray](https://github.com/pavan1173/leetcode/tree/master/0152-maximum-product-subarray) |
 ## Combinatorics
 |  |
 | ------- |
